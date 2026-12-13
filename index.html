@@ -11,82 +11,308 @@
 <meta property="og:url" content="https://trycovely.com/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#content">Skip to content</a>
-<header class="site">
-  <a class="brand" href="index.html" aria-label="Covely home">
-    <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="230" fill="#3F86E0"/><g transform="translate(560.875 512) scale(8.5)"><path d="M20.57 -24.51 A32 32 0 1 0 20.57 24.51" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/><circle cx="-8" cy="-7" r="6" fill="#F3EDDD"/><circle cx="8" cy="-7" r="6" fill="#F3EDDD"/><circle cx="0" cy="7" r="6" fill="#F3EDDD"/></g></svg>
-    Covely
-  </a>
-  <nav class="site" aria-label="Main">
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="support.html">Support</a>
-  </nav>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="Covely home">
+      <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="230" fill="#3F86E0"/><g transform="translate(560.875 512) scale(8.5)"><path d="M20.57 -24.51 A32 32 0 1 0 20.57 24.51" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/><circle cx="-8" cy="-7" r="6" fill="#F3EDDD"/><circle cx="8" cy="-7" r="6" fill="#F3EDDD"/><circle cx="0" cy="7" r="6" fill="#F3EDDD"/></g></svg>
+      Covely
+    </a>
+    <nav aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#faq">Questions</a>
+      <a class="nav-cta" href="https://testflight.apple.com/join/pd7kBdz1">Get the beta</a>
+    </nav>
+  </div>
 </header>
 
 <main id="content">
-<section class="card hero">
-  <p class="eyebrow">Now in beta on iPhone</p>
-  <h1>Plans and photos, just for your people.</h1>
-  <p class="lede">Plans and photos get buried in group chats. Covely keeps them in one private place for your family or friends. No feed, no followers, no strangers.</p>
-  <a class="button" href="https://testflight.apple.com/join/pd7kBdz1">Try the beta on iPhone</a>
-  <p class="fine">Free while in beta. Opens in Apple's TestFlight app.</p>
-</section>
 
-<section aria-labelledby="what">
-  <h2 id="what" class="section-title">Everything your group shares, in one place</h2>
-  <div class="grid">
-    <div class="card feature">
-      <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
-      <h3>A shared calendar</h3>
-      <p>Birthdays, practices, trips and dinners. Everyone sees the plan, and you get a reminder before it starts.</p>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="beta-pill"><span class="dot" aria-hidden="true"></span>Now in beta on iPhone</p>
+      <h1>Plans and photos, just for your&nbsp;people.</h1>
+      <p class="lede">Covely is a private shared calendar and photo album for your family or friends. Everyone sees the plan, everyone adds their photos, and nobody else can look in.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://testflight.apple.com/join/pd7kBdz1">Try the beta on iPhone</a>
+        <a class="btn btn-quiet" href="#how">See how it works</a>
+      </div>
+      <p class="fine">Free while in beta. Installs through Apple's TestFlight app.</p>
     </div>
-    <div class="card feature">
-      <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg></div>
-      <h3>Shared photo albums</h3>
-      <p>Everyone adds their photos to the same album, so nobody has to ask "can you send me those?" again.</p>
-    </div>
-    <div class="card feature">
-      <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11v2a1 1 0 0 0 1 1h2l5 4V6L7 10H5a1 1 0 0 0-1 1z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg></div>
-      <h3>Posts for the group</h3>
-      <p>Share news and updates with replies and reactions, without it getting lost in a busy chat.</p>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="ps-status"><span>9:41</span><span class="ps-icons"></span></div>
+          <div class="ps-head">
+            <div>
+              <p class="ps-hello">Good morning, Dani</p>
+              <p class="ps-cove">The Rivera Cove</p>
+            </div>
+            <div class="ps-avatars"><i class="a1">M</i><i class="a2">J</i><i class="a3">L</i></div>
+          </div>
+
+          <div class="ps-card ps-next">
+            <div class="ps-date"><b>14</b><span>Sat</span></div>
+            <div>
+              <p class="ps-title">Lucy's soccer game</p>
+              <p class="ps-meta">9:00 AM at Oak Park field</p>
+            </div>
+          </div>
+
+          <div class="ps-card">
+            <div class="ps-row"><p class="ps-title">Beach Day</p><p class="ps-new">12 new</p></div>
+            <div class="ps-grid">
+              <span class="ph ph-sunset"></span><span class="ph ph-sea"></span><span class="ph ph-sand"></span>
+              <span class="ph ph-park"></span><span class="ph ph-cake"></span><span class="ph ph-more">+7</span>
+            </div>
+          </div>
+
+          <div class="ps-card ps-post">
+            <i class="a2">J</i>
+            <div>
+              <p class="ps-title">Grandpa's birthday dinner moved to 6pm</p>
+              <p class="ps-meta">3 replies</p>
+            </div>
+          </div>
+
+          <div class="ps-tabs"><span class="on"></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+
+      <div class="float float-note">
+        <span class="fn-icon">📸</span>
+        <div><b>Mom added 12 photos</b><span>to Beach Day</span></div>
+      </div>
+      <div class="float float-remind">
+        <span class="fr-bar"></span>
+        <div><b>Tomorrow, 9:00 AM</b><span>Lucy's soccer game</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="card steps" aria-labelledby="how">
-  <h2 id="how">How it works</h2>
-  <ol>
-    <li><strong>Create a Cove.</strong> That's your group's private space: your family, your friends, your team.</li>
-    <li><strong>Invite your people.</strong> Send them an invite code by text. Only people you invite can get in.</li>
-    <li><strong>Share as you go.</strong> Add plans and photos, and everyone in the Cove sees them.</li>
-  </ol>
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="wrap problem-grid">
+    <div class="chat" aria-label="An example group chat where plans and photos get lost">
+      <p class="bubble them">wait what time is the party saturday?</p>
+      <p class="bubble them">did anyone get the pics from the lake</p>
+      <p class="bubble me">scroll up, I sent it last week</p>
+      <p class="bubble them">which week 😅</p>
+      <p class="bubble them faded">can someone resend the address</p>
+      <p class="bubble them faded2">?</p>
+    </div>
+    <div class="problem-copy">
+      <h2>The group chat is where plans go to get lost.</h2>
+      <p>Dates, addresses and photos end up buried under hundreds of messages. Half the photos never get shared at all. Covely gives them a home that stays put, so the answer is always one tap away.</p>
+    </div>
+  </div>
 </section>
 
-<section class="card private" aria-labelledby="private">
-  <h2 id="private">Private by design</h2>
-  <ul>
-    <li>Only members of your Cove can see what's in it.</li>
-    <li>No ads, and we don't sell your data.</li>
-    <li>Delete your account anytime from Settings.</li>
-  </ul>
-  <p><a href="privacy.html">Read our privacy policy</a></p>
+<!-- HOW -->
+<section class="how" id="how">
+  <div class="wrap">
+    <h2 class="center">Set up in a minute</h2>
+    <ol class="steps">
+      <li>
+        <span class="step-n">1</span>
+        <h3>Create a Cove</h3>
+        <p>A Cove is your group's private space. Name it after your family, your friends or your team.</p>
+        <div class="mini mini-create"><span class="mc-icon"></span><span class="mc-line">The Rivera Cove</span><span class="mc-btn">Create</span></div>
+      </li>
+      <li>
+        <span class="step-n">2</span>
+        <h3>Invite your people</h3>
+        <p>Text them an invite code. Only people you invite can join, and you decide what each person can add.</p>
+        <div class="mini mini-code"><span>Invite code</span><b>R7K2 Q9PX</b></div>
+      </li>
+      <li>
+        <span class="step-n">3</span>
+        <h3>Share as you go</h3>
+        <p>Add plans and photos whenever you like. Everyone in the Cove sees them and gets a notification.</p>
+        <div class="mini mini-share"><span class="ph ph-sunset"></span><span class="ph ph-park"></span><span class="ph ph-sea"></span></div>
+      </li>
+    </ol>
+  </div>
 </section>
 
-<section class="card cta">
-  <h2>Bring your people together</h2>
-  <p>Covely is in beta on iPhone. Try it with your family or friends and tell us what you think.</p>
-  <a class="button" href="https://testflight.apple.com/join/pd7kBdz1">Try the beta on iPhone</a>
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="wrap">
+    <div class="feature">
+      <div class="feature-copy">
+        <h2>One calendar the whole group can see</h2>
+        <p>Birthdays, practices, trips and Sunday dinners in one place. Add an event and everyone in the Cove knows. Covely reminds you before it starts, and if the plan changes, everyone hears about it.</p>
+        <ul class="ticks">
+          <li>Reminders before every event</li>
+          <li>Updates when a plan changes</li>
+          <li>Share an event with only some people</li>
+        </ul>
+      </div>
+      <div class="feature-art art-cal" aria-hidden="true">
+        <div class="cal">
+          <p class="cal-month">December</p>
+          <div class="cal-week"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
+          <div class="cal-days">
+            <span class="mute">29</span><span class="mute">30</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+            <span>6</span><span>7</span><span class="ev">8</span><span>9</span><span>10</span><span>11</span><span class="ev">12</span>
+            <span>13</span><span class="sel">14</span><span>15</span><span>16</span><span class="ev">17</span><span>18</span><span>19</span>
+            <span>20</span><span>21</span><span>22</span><span>23</span><span class="ev">24</span><span class="ev">25</span><span>26</span>
+          </div>
+          <div class="cal-item"><span class="bar b1"></span><div><b>Lucy's soccer game</b><span>Sat 9:00 AM</span></div></div>
+          <div class="cal-item"><span class="bar b2"></span><div><b>Cookie baking at Grandma's</b><span>Wed 4:00 PM</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-copy">
+        <h2>Every photo from the day, in one album</h2>
+        <p>Everyone adds the photos from their own phone to the same album, so you get every angle of the party, not just yours. High-quality photos instead of the blurry ones a group text sends, and nobody has to ask "can you send me those?"</p>
+        <ul class="ticks">
+          <li>Albums for every trip, game and holiday</li>
+          <li>Everyone can add, everyone can save</li>
+          <li>Only your Cove can see them</li>
+        </ul>
+      </div>
+      <div class="feature-art art-album" aria-hidden="true">
+        <div class="album">
+          <span class="ph ph-sunset big"></span><span class="ph ph-sea"></span><span class="ph ph-sand"></span>
+          <span class="ph ph-park"></span><span class="ph ph-cake"></span><span class="ph ph-snow"></span>
+          <span class="ph ph-field"></span><span class="ph ph-sunset"></span>
+        </div>
+        <div class="contributors"><i class="a1">M</i><i class="a2">J</i><i class="a3">L</i><span>3 people added photos</span></div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-copy">
+        <h2>Posts for news that shouldn't scroll away</h2>
+        <p>Share an update with the whole group: a new baby, a change of plans, a recipe from Grandma. People can reply and react, and the post stays easy to find.</p>
+        <ul class="ticks">
+          <li>Replies and reactions</li>
+          <li>Pin important posts to the top</li>
+        </ul>
+      </div>
+      <div class="feature-art art-post" aria-hidden="true">
+        <div class="post">
+          <div class="post-head"><i class="a3">L</i><div><b>Lola</b><span>Yesterday</span></div></div>
+          <p>Grandma's tamale recipe, as promised! We're making them on the 23rd if anyone wants to help 🫔</p>
+          <div class="post-react"><span>❤️ 6</span><span>🙌 3</span><span class="post-replies">4 replies</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVATE -->
+<section class="private-band">
+  <div class="wrap private-grid">
+    <div>
+      <h2>Private isn't a setting. It's the whole point.</h2>
+      <p>Covely has no public profiles, no feed and no strangers. It's built for people who want to share with the people they love, without putting it on social media.</p>
+      <a class="link-light" href="privacy.html">Read our privacy policy</a>
+    </div>
+    <ul class="private-list">
+      <li><b>Only your Cove can see it.</b> Everything you share is visible to the members of that Cove and nobody else.</li>
+      <li><b>No ads. We don't sell your data.</b> Covely doesn't use your photos or plans to sell anything.</li>
+      <li><b>You stay in control.</b> Owners choose who can add events, posts and photos, and you can delete your account from Settings at any time.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="who">
+  <div class="wrap">
+    <h2 class="center">Made for the people you actually see</h2>
+    <div class="who-row">
+      <div class="who-item"><span class="who-emoji" aria-hidden="true">🏡</span><h3>Families</h3><p>Grandparents included. Covely is simple enough for everyone, and nobody needs a social media account.</p></div>
+      <div class="who-item"><span class="who-emoji" aria-hidden="true">🥂</span><h3>Friend groups</h3><p>Trips, birthdays and game nights, with every photo in one place afterwards.</p></div>
+      <div class="who-item"><span class="who-emoji" aria-hidden="true">⚽</span><h3>Teams and clubs</h3><p>Game days, snack schedules and the season's photos, shared with every parent.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-sec" id="faq">
+  <div class="wrap narrow">
+    <h2 class="center">Questions</h2>
+    <details>
+      <summary>How much does Covely cost?</summary>
+      <p>Covely is free while it's in beta.</p>
+    </details>
+    <details>
+      <summary>Is there an Android app?</summary>
+      <p>Not yet. Covely is on iPhone first. Email <a href="mailto:support@trycovely.com">support@trycovely.com</a> if you'd like to know when Android is ready.</p>
+    </details>
+    <details>
+      <summary>What is TestFlight?</summary>
+      <p>TestFlight is Apple's official app for trying apps before they reach the App Store. Tap "Try the beta," install TestFlight when it asks, and then install Covely from there.</p>
+    </details>
+    <details>
+      <summary>Who can see what I share?</summary>
+      <p>Only the members of the Cove you share it in. There are no public profiles or feeds. Read the <a href="privacy.html">privacy policy</a> for the details.</p>
+    </details>
+    <details>
+      <summary>Can I be in more than one Cove?</summary>
+      <p>Yes. You can be in a Cove for your family, another for your friends and another for your kid's team, and switch between them in the app.</p>
+    </details>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="final">
+  <div class="wrap final-inner">
+    <h2>Bring your people together.</h2>
+    <p>Start a Cove, invite a few people, and add your first plan tonight.</p>
+    <a class="btn btn-light" href="https://testflight.apple.com/join/pd7kBdz1">Try the beta on iPhone</a>
+  </div>
 </section>
 </main>
 
-<footer class="site">
-  <p>© 2026 Covely · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a> · <a href="mailto:support@trycovely.com">support@trycovely.com</a></p>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html" aria-label="Covely home">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="230" fill="#3F86E0"/><g transform="translate(560.875 512) scale(8.5)"><path d="M20.57 -24.51 A32 32 0 1 0 20.57 24.51" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"/><circle cx="-8" cy="-7" r="6" fill="#F3EDDD"/><circle cx="8" cy="-7" r="6" fill="#F3EDDD"/><circle cx="0" cy="7" r="6" fill="#F3EDDD"/></g></svg>
+        Covely
+      </a>
+      <p>Plans and photos, just for your people.</p>
+    </div>
+    <div>
+      <h3>Covely</h3>
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="https://testflight.apple.com/join/pd7kBdz1">Get the beta</a>
+    </div>
+    <div>
+      <h3>Help</h3>
+      <a href="support.html">Support</a>
+      <a href="#faq">Questions</a>
+      <a href="mailto:support@trycovely.com">support@trycovely.com</a>
+    </div>
+    <div>
+      <h3>Legal</h3>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+  </div>
+  <p class="wrap copy">© 2026 Covely</p>
 </footer>
 </body>
 </html>
