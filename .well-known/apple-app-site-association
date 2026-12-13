@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["62HGS9F46L.com.isaiahleano.nesting"],
+        "components": [
+          { "/": "/join", "?": { "code": "?*" }, "comment": "Cove invite links open in the app" }
+        ]
+      }
+    ]
+  }
+}
