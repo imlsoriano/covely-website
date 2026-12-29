@@ -63,7 +63,11 @@ body.home main { max-width: none; padding: 0; margin: 0; }
 .ps-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 .ps-stats div { background: #E4EEFB; border-radius: 14px; padding: 8px 8px 9px; }
 .ps-stats b { display: block; font-size: 18px; color: var(--primary); line-height: 1.1; }
-.ps-stats span { font-size: 9.5px; font-weight: 600; color: #242A33; line-height: 1.2; display: block; }
+.ps-stats span { font-size: 9.5px; font-weight: 600; color: #5E6773; line-height: 1.2; display: block; }
+/* Same tile colors as the app's Home (terracotta, teal, plum) */
+.ps-stats .t-events { background: #FBECE7; } .ps-stats .t-events b { color: #A54B32; }
+.ps-stats .t-photos { background: #E3F0EF; } .ps-stats .t-photos b { color: #24706E; }
+.ps-stats .t-posts  { background: #F1EAF4; } .ps-stats .t-posts b  { color: #6E4580; }
 .ps-sec { margin: 4px 0 -4px; padding: 0 4px; font-size: 13px; font-weight: 700; }
 .ps-card { background: #fff; border-radius: 16px; padding: 10px; box-shadow: 0 4px 14px rgba(36, 42, 51, 0.05); }
 .ps-week { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; padding: 8px 6px; }
